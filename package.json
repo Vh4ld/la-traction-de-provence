@@ -28,8 +28,8 @@
     "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "@types/turndown": "^5.0.6",
     "cheerio": "^1.2.0",
     "happy-dom": "^21.0.4",
@@ -37,7 +37,7 @@
     "sirv-cli": "^3.0.1",
     "tsx": "^4.23.15",
     "turndown": "^7.2.5",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "linkinator": {
